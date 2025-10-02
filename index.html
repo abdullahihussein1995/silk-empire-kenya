@@ -1,0 +1,1176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Silk Empire Kenya - Building Kenya's First Commercial-Scale Silk Industry">
+    <meta name="keywords" content="silk production, Kenya agriculture, sericulture, sustainable textiles">
+    <title>Silk Empire Kenya | Building Kenya's First Commercial-Scale Silk Industry</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-blue: #1e3a8a;
+            --primary-purple: #7c3aed;
+            --primary-pink: #db2777;
+            --accent-yellow: #fbbf24;
+            --accent-green: #10b981;
+            --text-dark: #1a202c;
+            --text-light: #64748b;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.7;
+            color: var(--text-dark);
+            overflow-x: hidden;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--primary-purple) 50%, var(--primary-pink) 100%);
+            color: white;
+            padding: 120px 20px 100px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            width: 200%;
+            height: 200%;
+            top: -50%;
+            left: -50%;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 1px, transparent 1px);
+            background-size: 50px 50px;
+            animation: moveGrid 20s linear infinite;
+        }
+
+        @keyframes moveGrid {
+            0% { transform: translate(0, 0); }
+            100% { transform: translate(50px, 50px); }
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: rgba(255,255,255,0.2);
+            padding: 10px 25px;
+            border-radius: 50px;
+            font-size: 0.9em;
+            font-weight: 600;
+            margin-bottom: 25px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.3);
+            animation: fadeInDown 0.8s ease;
+        }
+
+        .hero h1 {
+            font-size: 4em;
+            margin-bottom: 25px;
+            font-weight: 800;
+            line-height: 1.2;
+            animation: fadeInUp 1s ease 0.2s both;
+            text-shadow: 0 4px 6px rgba(0,0,0,0.3);
+        }
+
+        .hero .tagline {
+            font-size: 1.5em;
+            margin-bottom: 20px;
+            opacity: 0.95;
+            font-weight: 300;
+            animation: fadeInUp 1s ease 0.4s both;
+        }
+
+        .hero .impact-statement {
+            font-size: 1.2em;
+            max-width: 900px;
+            margin: 0 auto 40px;
+            line-height: 1.8;
+            animation: fadeInUp 1s ease 0.6s both;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+            animation: fadeInUp 1s ease 0.8s both;
+        }
+
+        .cta-button {
+            padding: 18px 45px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 1.1em;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            cursor: pointer;
+        }
+
+        .cta-primary {
+            background: white;
+            color: var(--primary-blue);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        .cta-primary:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+        }
+
+        .cta-secondary {
+            background: transparent;
+            color: white;
+            border: 2px solid white;
+        }
+
+        .cta-secondary:hover {
+            background: white;
+            color: var(--primary-blue);
+            transform: translateY(-5px);
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Navigation */
+        nav {
+            background: rgba(255,255,255,0.98);
+            padding: 18px 50px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+            backdrop-filter: blur(10px);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 45px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 600;
+            transition: color 0.3s ease;
+            position: relative;
+        }
+
+        nav a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 3px;
+            background: var(--primary-purple);
+            transition: width 0.3s ease;
+        }
+
+        nav a:hover::after {
+            width: 100%;
+        }
+
+        /* Section Styles */
+        section {
+            padding: 100px 20px;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 70px;
+        }
+
+        .section-label {
+            color: var(--primary-purple);
+            font-weight: 700;
+            font-size: 0.95em;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 15px;
+        }
+
+        .section-title {
+            font-size: 3em;
+            color: var(--text-dark);
+            margin-bottom: 20px;
+            font-weight: 800;
+        }
+
+        .section-description {
+            font-size: 1.2em;
+            color: var(--text-light);
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .content-wrapper {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* Impact Metrics */
+        .impact-metrics {
+            background: linear-gradient(to bottom, #f8fafc, #ffffff);
+        }
+
+        .metrics-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .metric-card {
+            background: white;
+            padding: 45px 35px;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+            transition: all 0.4s ease;
+            border: 2px solid transparent;
+            text-align: center;
+        }
+
+        .metric-card:hover {
+            transform: translateY(-15px);
+            box-shadow: 0 20px 60px rgba(124,58,237,0.2);
+            border-color: var(--primary-purple);
+        }
+
+        .metric-icon {
+            font-size: 3.5em;
+            margin-bottom: 20px;
+        }
+
+        .metric-number {
+            font-size: 3.5em;
+            font-weight: 800;
+            color: var(--primary-purple);
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        .metric-label {
+            font-size: 1.1em;
+            font-weight: 600;
+            color: var(--text-dark);
+            margin-bottom: 10px;
+        }
+
+        .metric-description {
+            color: var(--text-light);
+            font-size: 0.95em;
+            line-height: 1.6;
+        }
+
+        /* Problem Solution */
+        .problem-solution {
+            background: white;
+        }
+
+        .two-column {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            margin-top: 50px;
+        }
+
+        .problem-box, .solution-box {
+            padding: 50px 40px;
+            border-radius: 20px;
+            position: relative;
+        }
+
+        .problem-box {
+            background: linear-gradient(135deg, #fee2e2 0%, #fecaca 100%);
+            border-left: 6px solid #dc2626;
+        }
+
+        .solution-box {
+            background: linear-gradient(135deg, #d1fae5 0%, #a7f3d0 100%);
+            border-left: 6px solid #059669;
+        }
+
+        .box-title {
+            font-size: 1.8em;
+            margin-bottom: 25px;
+            font-weight: 700;
+        }
+
+        .box-list {
+            list-style: none;
+        }
+
+        .box-list li {
+            padding: 15px 0;
+            padding-left: 35px;
+            position: relative;
+            font-size: 1.05em;
+            line-height: 1.7;
+        }
+
+        .box-list li::before {
+            content: '→';
+            position: absolute;
+            left: 0;
+            font-weight: 700;
+            font-size: 1.3em;
+        }
+
+        .problem-box .box-list li::before {
+            color: #dc2626;
+        }
+
+        .solution-box .box-list li::before {
+            color: #059669;
+        }
+
+        /* Economic Impact */
+        .economic-impact {
+            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--primary-purple) 100%);
+            color: white;
+        }
+
+        .economic-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 35px;
+            max-width: 1200px;
+            margin: 50px auto 0;
+        }
+
+        .economic-card {
+            background: rgba(255,255,255,0.15);
+            backdrop-filter: blur(10px);
+            padding: 40px 30px;
+            border-radius: 20px;
+            border: 2px solid rgba(255,255,255,0.2);
+            transition: all 0.3s ease;
+        }
+
+        .economic-card:hover {
+            background: rgba(255,255,255,0.25);
+            transform: translateY(-10px);
+        }
+
+        .economic-card h3 {
+            font-size: 1.6em;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        .economic-card p {
+            font-size: 1.05em;
+            line-height: 1.8;
+            opacity: 0.95;
+        }
+
+        /* Timeline */
+        .innovation {
+            background: #f8fafc;
+        }
+
+        .timeline {
+            max-width: 900px;
+            margin: 60px auto 0;
+            position: relative;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            top: 0;
+            bottom: 0;
+            width: 4px;
+            background: linear-gradient(to bottom, var(--primary-purple), var(--primary-pink));
+            transform: translateX(-50%);
+        }
+
+        .timeline-item {
+            margin-bottom: 60px;
+            position: relative;
+        }
+
+        .timeline-content {
+            width: 45%;
+            padding: 35px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            position: relative;
+        }
+
+        .timeline-item:nth-child(odd) .timeline-content {
+            margin-left: 55%;
+        }
+
+        .timeline-item:nth-child(even) .timeline-content {
+            margin-right: 55%;
+            text-align: right;
+        }
+
+        .timeline-dot {
+            position: absolute;
+            left: 50%;
+            top: 40px;
+            width: 20px;
+            height: 20px;
+            background: var(--primary-purple);
+            border: 4px solid white;
+            border-radius: 50%;
+            transform: translateX(-50%);
+            box-shadow: 0 0 0 4px rgba(124,58,237,0.2);
+        }
+
+        .phase-label {
+            font-weight: 700;
+            color: var(--primary-purple);
+            font-size: 0.9em;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+        }
+
+        .phase-title {
+            font-size: 1.5em;
+            font-weight: 700;
+            margin-bottom: 15px;
+            color: var(--text-dark);
+        }
+
+        .phase-description {
+            color: var(--text-light);
+            line-height: 1.7;
+        }
+
+        /* Sustainability */
+        .sustainability {
+            background: linear-gradient(to bottom, #ecfdf5, #d1fae5);
+        }
+
+        .sustainability-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 40px;
+            max-width: 1200px;
+            margin: 60px auto 0;
+        }
+
+        .sustainability-card {
+            background: white;
+            padding: 45px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+            border-top: 5px solid #059669;
+            transition: all 0.3s ease;
+        }
+
+        .sustainability-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 50px rgba(5,150,105,0.2);
+        }
+
+        .sustainability-icon {
+            font-size: 3em;
+            margin-bottom: 20px;
+        }
+
+        .sustainability-card h3 {
+            font-size: 1.5em;
+            color: var(--text-dark);
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+
+        .sustainability-card p {
+            color: var(--text-light);
+            line-height: 1.8;
+        }
+
+        /* Final CTA */
+        .final-cta {
+            background: linear-gradient(135deg, #1e1b4b 0%, var(--primary-purple) 100%);
+            color: white;
+            padding: 120px 20px;
+            text-align: center;
+        }
+
+        .final-cta-content {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .final-cta h2 {
+            font-size: 3.5em;
+            margin-bottom: 25px;
+            font-weight: 800;
+        }
+
+        .final-cta p {
+            font-size: 1.4em;
+            margin-bottom: 50px;
+            line-height: 1.8;
+        }
+
+        /* Contact Form */
+        .contact-section {
+            background: white;
+        }
+
+        .contact-form {
+            max-width: 700px;
+            margin: 50px auto 0;
+            background: #f8fafc;
+            padding: 50px;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 15px 20px;
+            border: 2px solid #e2e8f0;
+            border-radius: 10px;
+            font-size: 1em;
+            font-family: inherit;
+            transition: all 0.3s ease;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: var(--primary-purple);
+            box-shadow: 0 0 0 3px rgba(124,58,237,0.1);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 150px;
+        }
+
+        .submit-btn {
+            background: linear-gradient(135deg, var(--primary-purple), var(--primary-pink));
+            color: white;
+            padding: 18px 60px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.2em;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            width: 100%;
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(124,58,237,0.4);
+        }
+
+        /* Footer */
+        footer {
+            background: #0f172a;
+            color: white;
+            padding: 60px 20px 30px;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-section h3 {
+            margin-bottom: 20px;
+            font-size: 1.3em;
+        }
+
+        .footer-section p,
+        .footer-section a {
+            color: #94a3b8;
+            line-height: 1.8;
+            text-decoration: none;
+        }
+
+        .footer-section a:hover {
+            color: var(--primary-purple);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid #334155;
+            color: #94a3b8;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 968px) {
+            .hero h1 {
+                font-size: 2.8em;
+            }
+            
+            .section-title {
+                font-size: 2.2em;
+            }
+            
+            .two-column {
+                grid-template-columns: 1fr;
+            }
+            
+            .timeline::before {
+                left: 30px;
+            }
+            
+            .timeline-content {
+                width: calc(100% - 80px);
+                margin-left: 80px !important;
+                text-align: left !important;
+            }
+            
+            .timeline-dot {
+                left: 30px;
+            }
+            
+            .cta-buttons {
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            nav ul {
+                gap: 20px;
+                font-size: 0.9em;
+            }
+        }
+
+        @media (max-width: 640px) {
+            .hero h1 {
+                font-size: 2.2em;
+            }
+            
+            .contact-form {
+                padding: 30px 25px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Hero Section -->
+    <div class="hero">
+        <div class="hero-content">
+            <div class="hero-badge">🏆 Transforming Kenya's Textile Future</div>
+            <h1>Silk Empire Kenya</h1>
+            <p class="tagline">Building Kenya's First Commercial-Scale Silk Industry From the Ground Up</p>
+            <p class="impact-statement">
+                Transforming Kenya from producing less than 2 tonnes annually to becoming East Africa's leading silk exporter, 
+                empowering thousands of women farmers, and capturing global markets worth billions.
+            </p>
+            <div class="cta-buttons">
+                <a href="#impact" class="cta-button cta-primary">View Impact Metrics →</a>
+                <a href="#contact" class="cta-button cta-secondary">Partner With Us</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li><a href="#impact">Impact</a></li>
+            <li><a href="#problem">The Challenge</a></li>
+            <li><a href="#economic">Economic Model</a></li>
+            <li><a href="#innovation">Innovation</a></li>
+            <li><a href="#sustainability">Sustainability</a></li>
+            <li><a href="#contact">Partner</a></li>
+        </ul>
+    </nav>
+
+    <!-- Impact Metrics -->
+    <section id="impact" class="impact-metrics">
+        <div class="section-header">
+            <div class="section-label">The Untapped Opportunity</div>
+            <h2 class="section-title">From 2 Tonnes to 10,000+ Tonnes</h2>
+            <p class="section-description">
+                Kenya produces less than 2 tonnes of silk annually while having the climate and capacity to produce over 10,000 tonnes. 
+                We're building the infrastructure to capture this 5,000x growth opportunity.
+            </p>
+        </div>
+        
+        <div class="metrics-grid">
+            <div class="metric-card">
+                <div class="metric-icon">🌱</div>
+                <span class="metric-number">10,000+</span>
+                <div class="metric-label">Tonnes Production Potential</div>
+                <p class="metric-description">Kenya can produce 5,000x more silk than current output of less than 2 tonnes annually</p>
+            </div>
+            
+            <div class="metric-card">
+                <div class="metric-icon">💰</div>
+                <span class="metric-number">KES 1.8M</span>
+                <div class="metric-label">Per Acre Annual Returns</div>
+                <p class="metric-description">Proven earning potential for farmers - significantly higher than traditional crops</p>
+            </div>
+            
+            <div class="metric-card">
+                <div class="metric-icon">🌍</div>
+                <span class="metric-number">$26B</span>
+                <div class="metric-label">Global Silk Market</div>
+                <p class="metric-description">Growing at 9.25% annually - Kenya currently captures virtually 0% of this market</p>
+            </div>
+            
+            <div class="metric-card">
+                <div class="metric-icon">👥</div>
+                <span class="metric-number">600</span>
+                <div class="metric-label">Current Farmers</div>
+                <p class="metric-description">Only 50 actively rear silkworms - massive room for scaling to thousands of producers</p>
+            </div>
+            
+            <div class="metric-card">
+                <div class="metric-icon">🏭</div>
+                <span class="metric-number">250</span>
+                <div class="metric-label">Acres Under Cultivation</div>
+                <p class="metric-description">Expanding from tiny base to thousands of acres across ideal climate zones</p>
+            </div>
+            
+            <div class="metric-card">
+                <div class="metric-icon">📈</div>
+                <span class="metric-number">5,000x</span>
+                <div class="metric-label">Growth Opportunity</div>
+                <p class="metric-description">Building an industry from scratch with validated climate suitability and demand</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem Solution -->
+    <section id="problem" class="problem-solution">
+        <div class="content-wrapper">
+            <div class="section-header">
+                <div class="section-label">The Opportunity</div>
+                <h2 class="section-title">An Industry Waiting to be Built</h2>
+            </div>
+            
+            <div class="two-column">
+                <div class="problem-box">
+                    <h3 class="box-title">🚨 The Current Reality</h3>
+                    <ul class="box-list">
+                        <li><strong>Less than 2 tonnes</strong> of silk produced annually despite 10,000+ tonne capacity</li>
+                        <li><strong>Only 600 farmers</strong> involved, with fewer than 50 actually rearing silkworms</li>
+                        <li><strong>Just 250 acres</strong> under mulberry cultivation across the entire country</li>
+                        <li><strong>No commercial processing</strong> infrastructure for value-added silk products</li>
+                        <li><strong>Zero export presence</strong> in a $26 billion global market growing at 9.25% annually</li>
+                        <li><strong>Limited knowledge transfer</strong> - skills and technical expertise concentrated in few areas</li>
+                        <li><strong>High rural unemployment</strong> especially among women, with proven silk farming alternative</li>
+                    </ul>
+                </div>
+                
+                <div class="solution-box">
+                    <h3 class="box-title">✅ Our Solution</h3>
+                    <ul class="box-list">
+                        <li><strong>Commercial-scale production</strong> targeting 1,000+ tonnes in first 5 years</li>
+                        <li><strong>Training 5,000+ farmers</strong> with proven KES 1.8M per acre earning potential</li>
+                        <li><strong>Strategic county expansion</strong> focusing on Western, Nyanza, Central, and Eastern regions</li>
+                        <li><strong>Full value chain</strong> from mulberry cultivation to finished premium textiles</li>
+                        <li><strong>Export-ready infrastructure</strong> targeting EU, US, and Asian luxury markets</li>
+                        <li><strong>Technology & research</strong> partnership with KALRO and international sericulture experts</li>
+                        <li><strong>Climate-resilient income</strong> for farmers - mulberry thrives in erratic weather</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Economic Impact -->
+    <section id="economic" class="economic-impact">
+        <div class="content-wrapper">
+            <div class="section-header">
+                <div class="section-label" style="color: rgba(255,255,255,0.9);">Economic Model</div>
+                <h2 class="section-title" style="color: white;">Building a New Industry. Creating Real Value.</h2>
+                <p class="section-description" style="color: rgba(255,255,255,0.9);">
+                    Our business model leverages Kenya's proven climate suitability and existing global market demand to create a profitable, scalable silk production enterprise.
+                </p>
+            </div>
+            
+            <div class="economic-cards">
+                <div class="economic-card">
+                    <h3>🎯 The Opportunity</h3>
+                    <p><strong>Global Market:</strong> $26B growing at 9.25% annually<br><br>
+                    <strong>Current Production:</strong> Less than 2 tonnes per year<br><br>
+                    <strong>Proven Capacity:</strong> 10,000+ tonnes possible with ideal climate<br><br>
+                    <strong>Per Acre Returns:</strong> KES 1.8M annually for farmers vs. traditional crops</p>
+                </div>
+                
+                <div class="economic-card">
+                    <h3>📊 Market Positioning</h3>
+                    <p><strong>First-mover advantage</strong> in commercial-scale East African silk<br><br>
+                    <strong>Export focus:</strong> EU, US luxury textile markets with premium pricing<br><br>
+                    <strong>Zero competition</strong> domestically - only 600 small-scale farmers exist<br><br>
+                    <strong>Government support</strong> via KALRO research partnership and textile policy</p>
+                </div>
+                
+                <div class="economic-card">
+                    <h3>🌱 Growth Strategy</h3>
+                    <p><strong>Phase 1:</strong> 100+ trained farmers, 500 tonnes in 3 years<br><br>
+                    <strong>Phase 2:</strong> Processing infrastructure for finished textiles<br><br>
+                    <strong>Phase 3:</strong> Export certification and international partnerships<br><br>
+                    <strong>Phase 4:</strong> Scale to 1,000+ farmers, 5,000+ tonnes, regional dominance</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Innovation Pipeline -->
+    <section id="innovation" class="innovation">
+        <div class="content-wrapper">
+            <div class="section-header">
+                <div class="section-label">Innovation Roadmap</div>
+                <h2 class="section-title">From Cottage Industry to Commercial Powerhouse</h2>
+                <p class="section-description">
+                    Strategic phased approach to transform Kenya from negligible silk production to becoming East Africa's leading exporter.
+                </p>
+            </div>
+            
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="phase-label">Phase 1 - Year 1-2</div>
+                        <h3 class="phase-title">Foundation & Proof of Concept</h3>
+                        <p class="phase-description">Establish 3 demonstration farms in Western and Central regions. Train initial cohort of 100 farmers. Scale from current 250 acres to 500+ acres. Achieve 50 tonnes annual production. Partner with KALRO for research and egg supply.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="phase-label">Phase 2 - Year 2-3</div>
+                        <h3 class="phase-title">Processing Infrastructure</h3>
+                        <p class="phase-description">Build cocoon processing and reeling facilities. Train 500+ farmers across 5 counties. Reach 200 tonnes production. Establish supply contracts with domestic textile manufacturers. Begin quality certification for export markets.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="phase-label">Phase 3 - Year 3-4</div>
+                        <h3 class="phase-title">Export Market Entry</h3>
+                        <p class="phase-description">Scale to 2,000 farmers and 500 tonnes output. Launch finished silk fabric production. Secure EU and US market certifications. Begin export operations targeting luxury fashion houses. Expand to Nyanza and Eastern regions.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="phase-label">Phase 4 - Year 5+</div>
+                        <h3 class="phase-title">Regional Leadership</h3>
+                        <p class="phase-description">Achieve 1,000+ tonnes annual production. Train 5,000+ farmers. Establish Kenya as East Africa's silk hub. Expand to Tanzania, Uganda, Rwanda markets. Launch premium Kenyan silk brand. Invest in bio-silk R&D innovations.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sustainability -->
+    <section id="sustainability" class="sustainability">
+        <div class="content-wrapper">
+            <div class="section-header">
+                <div class="section-label">Sustainability</div>
+                <h2 class="section-title">Triple Bottom Line: People, Planet, Profit</h2>
+                <p class="section-description">
+                    Our commitment to sustainable practices ensures long-term viability and positive environmental impact.
+                </p>
+            </div>
+            
+            <div class="sustainability-grid">
+                <div class="sustainability-card">
+                    <div class="sustainability-icon">🌱</div>
+                    <h3>Climate-Resilient Agriculture</h3>
+                    <p>Mulberry trees thrive in Kenya's climate, require minimal water compared to cotton, and perform well even with erratic rainfall. Perfect solution as farmers face unpredictable weather patterns affecting traditional crops.</p>
+                </div>
+                
+                <div class="sustainability-card">
+                    <div class="sustainability-icon">💰</div>
+                    <h3>Proven Economic Returns</h3>
+                    <p>Farmers earn up to KES 1.8 million per acre annually from silk - significantly higher than tea, coffee, or maize. Monthly income cycles provide financial stability compared to seasonal crop harvests.</p>
+                </div>
+                
+                <div class="sustainability-card">
+                    <div class="sustainability-icon">♻️</div>
+                    <h3>Circular Economy</h3>
+                    <p>Zero waste production model: silk pupae become high-protein animal feed or organic fertilizer, generating additional revenue streams. Every part of the process creates value.</p>
+                </div>
+                
+                <div class="sustainability-card">
+                    <div class="sustainability-icon">🎓</div>
+                    <h3>Knowledge & Skills Transfer</h3>
+                    <p>Partnership with KALRO and University of Nairobi's Sericulture Centre of Excellence ensures farmers receive world-class training in sustainable silk production techniques.</p>
+                </div>
+                
+                <div class="sustainability-card">
+                    <div class="sustainability-icon">🌍</div>
+                    <h3>Women Empowerment</h3>
+                    <p>Silk farming is less labor-intensive than traditional agriculture, ideal for women farmers. Can be managed alongside household responsibilities while generating substantial income.</p>
+                </div>
+                
+                <div class="sustainability-card">
+                    <div class="sustainability-icon">📱</div>
+                    <h3>Small Land Requirements</h3>
+                    <p>40,000 silkworms can be reared in just 4 square meters, producing 30-40kg of silk worth KES 45,000-100,000 per cycle. Perfect for small-scale farmers with limited land.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="final-cta">
+        <div class="final-cta-content">
+            <h2>Be Part of Building Kenya's Silk Industry</h2>
+            <p>Join us in transforming Kenya from producing less than 2 tonnes to becoming East Africa's premier silk exporter - creating thousands of jobs and capturing a share of the $26 billion global market.</p>
+            <div class="cta-buttons">
+                <a href="#contact" class="cta-button cta-primary">Schedule Partnership Discussion</a>
+                <a href="#" class="cta-button cta-secondary" onclick="alert('For detailed proposals, please contact us via the form below.'); return false;">Request Full Proposal</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact-section">
+        <div class="content-wrapper">
+            <div class="section-header">
+                <div class="section-label">Get In Touch</div>
+                <h2 class="section-title">Let's Build This Together</h2>
+                <p class="section-description">
+                    Whether you're a grant organization, impact investor, government partner, or strategic collaborator, we want to hear from you.
+                </p>
+            </div>
+            
+            <div class="contact-form">
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="organization">Organization *</label>
+                        <input type="text" id="organization" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="interest">Interest Area *</label>
+                        <select id="interest" required>
+                            <option value="">Select one...</option>
+                            <option value="grant">Grant Opportunity</option>
+                            <option value="investment">Investment Partnership</option>
+                            <option value="government">Government Collaboration</option>
+                            <option value="strategic">Strategic Partnership</option>
+                            <option value="employment">Employment Opportunity</option>
+                            <option value="supplier">Supplier/Vendor</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Message *</label>
+                        <textarea id="message" required placeholder="Tell us about your interest in Silk Empire Kenya and how we can work together..."></textarea>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">Send Message →</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Silk Empire Kenya</h3>
+                <p>Building Kenya's first commercial-scale silk industry. Transforming a 2-tonne cottage industry into a thousand-tonne export powerhouse. Empowering farmers. Capturing global markets.</p>
+                <p style="margin-top: 15px;">📍 Nairobi, Kenya</p>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <p><a href="#impact">Impact Metrics</a></p>
+                <p><a href="#problem">Our Solution</a></p>
+                <p><a href="#innovation">Innovation Pipeline</a></p>
+                <p><a href="#contact">Partner With Us</a></p>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Our Commitment</h3>
+                <p><strong>UN SDGs Alignment:</strong></p>
+                <p>• Gender Equality (SDG 5)</p>
+                <p>• Decent Work (SDG 8)</p>
+                <p>• Industry & Innovation (SDG 9)</p>
+                <p>• Responsible Consumption (SDG 12)</p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2025 Silk Empire Kenya. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+
+        // Form submission
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const formData = {
+                name: document.getElementById('name').value,
+                organization: document.getElementById('organization').value,
+                email: document.getElementById('email').value,
+                phone: document.getElementById('phone').value,
+                interest: document.getElementById('interest').value,
+                message: document.getElementById('message').value
+            };
+            
+            // Store in localStorage for demonstration
+            const submissions = JSON.parse(localStorage.getItem('silkEmpireSubmissions') || '[]');
+            submissions.push({
+                ...formData,
+                timestamp: new Date().toISOString()
+            });
+            localStorage.setItem('silkEmpireSubmissions', JSON.stringify(submissions));
+            
+            alert('Thank you for your interest in Silk Empire Kenya!\n\nYour message has been received. Our team will review it and respond within 24 hours.\n\nWe look forward to exploring how we can work together to transform Kenya\'s textile industry.');
+            
+            this.reset();
+        });
+
+        // Intersection Observer for scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const fadeInObserver = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe elements for animation
+        document.querySelectorAll('.metric-card, .problem-box, .solution-box, .economic-card, .timeline-item, .sustainability-card').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+            el.style.transition = 'all 0.8s ease';
+            fadeInObserver.observe(el);
+        });
+
+        // Navbar background on scroll
+        const nav = document.querySelector('nav');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 100) {
+                nav.style.background = 'rgba(255,255,255,0.95)';
+            } else {
+                nav.style.background = 'rgba(255,255,255,0.98)';
+            }
+        });
+
+        // Counter animation for metrics (when visible)
+        const metricsObserver = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const numbers = entry.target.querySelectorAll('.metric-number');
+                    numbers.forEach(num => {
+                        const text = num.textContent;
+                        // Simple animation effect - numbers are already set
+                        num.style.animation = 'fadeInUp 0.8s ease';
+                    });
+                    metricsObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.3 });
+
+        const metricsSection = document.querySelector('.impact-metrics');
+        if (metricsSection) {
+            metricsObserver.observe(metricsSection);
+        }
+    </script>
+</body>
+</html>
